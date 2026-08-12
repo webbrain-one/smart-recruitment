@@ -1,3 +1,5 @@
+
+
 # Personality recognition with twitter
 A Machine Learning Based Personality Recognition System for HR Recruitment Using Twitter. 
 
@@ -7,7 +9,7 @@ https://www.youtube.com/watch?v=XwziDf7AK5w
 ### Future Milestones
 
 - [ ] Fix Auth Issue
-- [ ] Add MongoDB 
+- [x] Add MongoDB
 - [ ] Cloud Host
 - [ ] Code Refactor
 
